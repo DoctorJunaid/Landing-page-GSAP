@@ -1,12 +1,42 @@
-# React + Vite
+Simple Landing Page with GSAP Animations
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a clean, single-page website that demonstrates a few modern animation techniques using the GreenSock Animation Platform (GSAP).
+📜 Description
 
-Currently, two official plugins are available:
+This is a minimalist landing page designed to showcase a few specific animation effects. The project includes a pre-loading animation, a custom mouse cursor, and a looping headline animation to create an engaging initial impression for visitors.
+Live Demo => https://doctorjunaid.github.io/Landing-page-GSAP/
+✨ Key Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+    Preloader Animation: A simple loading screen that animates out to reveal the main content.
 
-## Expanding the ESLint configuration
+    Custom Cursor: A circular cursor that follows the user's mouse movements across the page.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+    Looping Text Animation: The main headline cycles through a series of titles using a seamless GSAP timeline.
+
+🛠️ Technologies Used
+
+  React/Vite
+  JSX
+
+    GSAP (GreenSock Animation Platform): A professional-grade JavaScript library for high-performance animations.
+
+🚀 Getting Started
+
+To run this project on your local machine, follow these simple steps.
+
+    Clone the repository:
+
+    git clone https://github.com/DoctorJunaid/Landing-page-GSAP.git
+
+    Navigate to the project directory:
+
+    cd Landing-page-GSAP
+
+    Open the index.html file:
+    Simply open the index.html file in your web browser. No special build steps or local servers are required.
+
+👤 Author
+
+    Junaid Aurangzeb
+
+    GitHub: @DoctorJunaid
